@@ -15,19 +15,23 @@ The following routes, defined in App, will render components between Navbar and 
 / - homepage
 
 /signup - popup to sign up
-
-+SessionForm
+   - SessionForm
 
 
 /login - popup to login
-
-+SessionForm
+   - SessionForm
 
 
 /boats - page showing all rentals after a search
-
+   - BoatIndex
+       -BoatIndexItem
 
 /boat/:boatId - single show page for rental
+   - BoatShowPage
 
-/bookings - page that shows the current users bookings (past & present)
+/booking/new
+   - NewBooking
+
+/users/user:id/bookings - page that shows the current users bookings (past & present)
+   - BookingsIndex
 
