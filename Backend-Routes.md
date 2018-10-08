@@ -24,18 +24,21 @@ boats
    - returns information for a boat
  
 bookings
- - GET /api/users/:id/bookings
+ - GET /api/users/:user_id/bookings
    - returns all bookings for a current user
- - POST /api/users/:id/bookings/new
+ - POST /api/users/:user_id/bookings/new
    - creates a new booking
- - PATCH /api/users/:id/bookings/:id
+ - PATCH /api/users/:user_id/bookings/:booking_id
    - edits a booking
- - DELETE /api/users/:id/bookings/:id
+ - DELETE /api/users/:user_id/bookings/:booking_id
    - deletes a booking
 
 reviews
  - GET /api/boats/:id/reviews 
    - get all reviews for a boat
- - POST /api/boats/:id/reviews - create a review
- - PATCH /api/reviews/:id - edit a current users review
- - DELETE /api/reviews/:id - remove a current user review
+ - POST /api/boats/:boat_id/reviews 
+   - create a review
+ - PATCH /api/boats/:boat_id/reviews/:rev_id 
+   - edit a current users review
+ - DELETE /api/boats/:boat_id/reviews/:rev_id 
+   - remove a current user review
