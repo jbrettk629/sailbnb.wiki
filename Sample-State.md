@@ -21,12 +21,12 @@ Sample State
       },
       4: {
         id: 4,
-        owner_id: 3,
-        marina: "Noank,
-        town: "Groton",
-        state: "Connecticut",
-        rate: 129,
-        length: 33,
+        owner_id: 12,
+        marina: "",
+        town: "Charleston",
+        state: "South Carolina",
+        rate: 150,
+        length: 22,
         brand: "House Boat",
         sleeps: 5
         moored: false,
@@ -36,14 +36,14 @@ Sample State
       },
       20: {
         id: 20,
-        owner_id: 3,
+        owner_id: 7,
         marina: "Noank,
-        town: "Groton",
-        state: "Connecticut",
+        town: "Paris",
+        state: "",
         rate: 129,
         length: 33,
-        brand: "Beneteau",
-        sleeps: 3
+        brand: "House Boat",
+        sleeps: 4
         moored: false,
         shuttle: false,
         dock_power: true,
