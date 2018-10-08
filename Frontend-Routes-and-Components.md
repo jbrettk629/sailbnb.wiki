@@ -24,9 +24,9 @@ The following routes, defined in App, will render components between Navbar and 
 
 /boats - page showing all rentals after a search
    - BoatIndex
-       -BoatIndexItem
+       - BoatIndexItem
 
-/boat/:boatId - single show page for rental
+/boats/:boatId - single show page for rental
    - BoatShowPage
 
 /booking/new
