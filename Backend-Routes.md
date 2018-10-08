@@ -24,15 +24,15 @@ boats
    - returns boat show page
  
 bookings
- - GET /api/users/:user_id/bookings
-   - returns all bookings for a current user
- - POST /api/users/:user_id/bookings
+ - GET /api/bookings/:type/:id
+   - returns all bookings for a boat or user
+ - POST /api/bookings
    - creates a new booking
- - DELETE /api/users/:user_id/bookings/:booking_id
+ - DELETE /api/bookings/:booking_id
    - deletes a booking
 
 reviews
- - GET /api/boats/:id/reviews 
+ - GET /api/boats/:boat_id/reviews 
    - get all reviews for a boat
  - POST /api/boats/:boat_id/reviews 
    - create a review
