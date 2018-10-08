@@ -23,15 +23,16 @@ The following routes, defined in App, will render components between Navbar and 
 
 
 /boats - page showing all rentals after a search
-   - BoatIndex
-       - BoatIndexItem
+   - Boat Index
+       - Boat Index Item
 
 /boats/:boatId - single show page for rental
-   - BoatShowPage
+   - Boat Show Page
+   - Reviews after boat info
 
-/booking/new
-   - NewBooking
+/bookings/new
+   - New Booking page
 
-/users/user:id/bookings - page that shows the current users bookings (past & present)
+/bookings - page that shows the current users bookings (past & present)
    - BookingsIndex
 
