@@ -21,15 +21,13 @@ boats
  - GET /api/boats
    - returns relevant boats (filtered by data/params)
  - GET /api/boats/:id
-   - returns information for a boat
+   - returns boat show page
  
 bookings
  - GET /api/users/:user_id/bookings
    - returns all bookings for a current user
- - POST /api/users/:user_id/bookings/new
+ - POST /api/users/:user_id/bookings
    - creates a new booking
- - PATCH /api/users/:user_id/bookings/:booking_id
-   - edits a booking
  - DELETE /api/users/:user_id/bookings/:booking_id
    - deletes a booking
 
