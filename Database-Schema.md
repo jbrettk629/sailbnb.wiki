@@ -17,12 +17,13 @@ column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
 `owner_id` | string | not null, foreign key
-`marina` | string | not null
+`description` | text |
+`marina` | string | 
 `town` | string | not null
 `state` | string | not null
 `rate` | integer | not null
 `length` | integer | not  null
-`brand` | string | not null
+`brand` | string | 
 `sleeps` | string | not null
 `moored` | boolean | not  null
 `shuttle` | boolean | not null
