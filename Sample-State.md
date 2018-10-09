@@ -7,7 +7,7 @@
       1: {
         id: 1,
         owner_id: 3,
-        marina: "Noank,
+        marina: "Noank",
         town: "Groton",
         state: "Connecticut",
         rate: 129,
