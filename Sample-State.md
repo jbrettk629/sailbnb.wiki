@@ -1,5 +1,6 @@
-Sample State
 
+
+```js
 {
   entities: {
     boats: {
@@ -74,3 +75,4 @@ Sample State
   },
   session: { currentUserId: 25 }
 }
+```
