@@ -66,6 +66,35 @@
         birthday: 06/29/1989,
       }
     }
+    bookings: {
+      1: {
+        checkin: 10/12/2018,
+        checkout: 10/15/2018,
+        boat_id: 4,
+        user_id: 15
+      }
+      6: {
+        checkin: 1/13/2018,
+        checkout: 1/15/2018,
+        boat_id: 20,
+        user_id: 3
+      }
+    }
+    reviews: {
+      2: {
+        user_id: 3,
+        boat_id: 6,
+        comment: "Dave and his boat were awesome!"
+        rating: 4.5
+      }
+      7: {
+        user_id: 8,
+        boat_id: 20,
+        comment: "Toilet made the whole boat stink, booked 
+                  for 3 days, left after one. Avoid!!"
+        rating: 1
+      }
+    }
   },
   ui: {
     loading: true/false
