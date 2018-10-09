@@ -38,7 +38,7 @@
       20: {
         id: 20,
         owner_id: 7,
-        marina: "Noank,
+        marina: "",
         town: "Paris",
         state: "",
         rate: 129,
@@ -55,14 +55,14 @@
       11: {
         id: 11,
         name: "John Smith",
-        email: "js@email.com,
+        email: "js@email.com",
         birthday: 06/29/2001,
         
       },
       25: {
         id: 25,
         name: "Sally Greenwood",
-        email: "sg@email.com,
+        email: "sg@email.com",
         birthday: 06/29/1989,
       }
     }
