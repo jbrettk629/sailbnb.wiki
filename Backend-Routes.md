@@ -1,10 +1,15 @@
 Backend Routes
 
-HTML
- - GET / StaticPagesController#root
+**HTML**
 
-API EndPoints
+***
 
+ - `GET` / `StaticPagesController#root`
+
+**API EndPoints**
+
+***
+```js
 users
  - GET /api/users/user_id
     - returns the user information
@@ -40,3 +45,4 @@ reviews
    - edit a current users review
  - DELETE /api/boats/:boat_id/reviews/:rev_id 
    - remove a current user review
+```
