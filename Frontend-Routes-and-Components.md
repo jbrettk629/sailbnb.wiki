@@ -10,7 +10,7 @@ Components are organized as follows:
 The following routes, defined in `App`, will render components between `Navbar` and `Footer`
 
 - `/` 
-  - homepage
+  - `Homepage`
 
 - `/signup` 
    - `SessionForm`
