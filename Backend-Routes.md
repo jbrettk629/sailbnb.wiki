@@ -9,8 +9,8 @@ Backend Routes
 **API EndPoints**
 
 ***
-```js
-users
+
+**`users`**
  - GET /api/users/user_id
     - returns the user information
  - Post /api/users 
