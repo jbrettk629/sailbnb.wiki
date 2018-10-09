@@ -66,7 +66,7 @@ column name | data type | details
 `user_id` | integer | not null, foreign key
 `boat_id` | integer | not null, foreign key
 `comment` | text | not null
-`rating` | integer | not null
+`rating` | float | not null
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
 
