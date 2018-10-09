@@ -11,38 +11,38 @@ Backend Routes
 ***
 
 **`users`**
- - GET /api/users/user_id
+ - `GET /api/users/user_id`
     - returns the user information
- - Post /api/users 
+ - `Post /api/users` 
     - sign up
 
-session
- - POST /api/session
+**`session`**
+ - `POST /api/session`
     - login
- - DELETE /api/session
+ - `DELETE /api/session`
     - log out
 
-boats
- - GET /api/boats
+**`boats`**
+ - `GET /api/boats`
    - returns relevant boats (filtered by data/params)
- - GET /api/boats/:id
+ - `GET /api/boats/:id`
    - returns boat show page
  
-bookings
- - GET /api/bookings/:type/:id
+**`bookings`**
+ - `GET /api/bookings/:type/:id`
    - returns all bookings for a boat or user
- - POST /api/bookings
+ - `POST /api/bookings`
    - creates a new booking
- - DELETE /api/bookings/:booking_id
+ - `DELETE /api/bookings/:booking_id`
    - deletes a booking
 
-reviews
- - GET /api/boats/:boat_id/reviews 
+**`reviews`**
+ - `GET /api/boats/:boat_id/reviews`
    - get all reviews for a boat
- - POST /api/boats/:boat_id/reviews 
+ - `POST /api/boats/:boat_id/reviews` 
    - create a review
- - PATCH /api/boats/:boat_id/reviews/:rev_id 
+ - `PATCH /api/boats/:boat_id/reviews/:rev_id`
    - edit a current users review
- - DELETE /api/boats/:boat_id/reviews/:rev_id 
+ - `DELETE /api/boats/:boat_id/reviews/:rev_id` 
    - remove a current user review
 ```
