@@ -11,6 +11,9 @@ column name | data type | details
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
 
+ - index on email, unique: true
+ - index on session_token, unique: true
+
 ## `boats`
 column name | data type | details
 -|-|-
