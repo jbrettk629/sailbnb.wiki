@@ -89,8 +89,7 @@
       7: {
         user_id: 8,
         boat_id: 20,
-        comment: "Toilet made the whole boat stink, booked 
-                  for 3 days, left after one. Avoid!!"
+        comment: "Toilet made the whole boat stink, booked for 3 days, left after one. Avoid!!",
         rating: 1
       }
     }
