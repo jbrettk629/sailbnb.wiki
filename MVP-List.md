@@ -31,7 +31,7 @@ Sailbnb, an Airbnb clone, is an application that lets users rent out there boats
 **8. Dashboard and Profile (10/11/2018, 1 day)**
    - Users have a dashboard of past trips
 
-**9. Recommended for You 
+**9. Recommended for You **
    - Horizontal 'Suggested Trips' section of scrollable rentals
 
 
