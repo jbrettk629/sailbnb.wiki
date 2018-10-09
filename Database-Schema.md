@@ -11,7 +11,7 @@ column name | data type | details
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
 
- - index on email, unique: true
+ - index on `email`, `unique: true`
  - index on session_token, unique: true
  - user has_many boats
  - user has_many bookings
