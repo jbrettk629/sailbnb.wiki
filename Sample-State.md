@@ -10,30 +10,29 @@
         marina: "Noank",
         town: "Groton",
         state: "Connecticut",
+        country: "USA",
         rate: 129,
         length: 33,
         brand: "Beneteau",
         sleeps: 3
-        moored: false,
-        shuttle: false,
-        dock_power: true,
-
-        
+        moored: true,
+        shuttle: true,
+        dock_power: false,
       },
       4: {
         id: 4,
         owner_id: 12,
         marina: "",
-        town: "Charleston",
-        state: "South Carolina",
-        rate: 150,
-        length: 22,
-        brand: "House Boat",
-        sleeps: 5
+        town: "Naples",
+        state: "",
+        country: "Italy"
+        rate: 500,
+        length: 78,
+        brand: "Prestige Yachts",
+        sleeps: 8
         moored: false,
         shuttle: false,
         dock_power: true,
-
       },
       20: {
         id: 20,
@@ -41,14 +40,14 @@
         marina: "",
         town: "Paris",
         state: "",
+        country: "France",
         rate: 129,
         length: 33,
-        brand: "House Boat",
+        brand: "House boat",
         sleeps: 4
         moored: false,
         shuttle: false,
         dock_power: true,
-
       }
     },
     users: {
