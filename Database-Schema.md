@@ -13,8 +13,8 @@ column name | data type | details
 
  - index on `email, unique: true`
  - index on `session_token, unique: true`
- - `user` has_many `boats`
- - `user` has_many `bookings`
+ - user `has_many` boats
+ - user `has_many` bookings
  - `user` has_many `reviews`
 
 ## `boats`
