@@ -1,4 +1,5 @@
 Welcome to the sailbnb wiki!
+Link to live site: https://my-sailbnb.herokuapp.com/#/
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
